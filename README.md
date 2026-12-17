@@ -5,6 +5,7 @@
 
 [![Portafolio Web](https://img.shields.io/badge/Portafolio_Web-juliouou.github.io-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://juliouou.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-%40juliouou-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/juliouou)
+[![Email](https://img.shields.io/badge/Correo-jcmaldonado21%40utpl.edu.ec-0369A1?style=flat-square&logo=gmail&logoColor=white)](mailto:jcmaldonado21@utpl.edu.ec)
 
 ---
 
@@ -43,8 +44,10 @@ He trabajado en proyectos de analítica, web semántica, GovTech, salud, educaci
 
 ---
 
-## Portafolio web
+## Portafolio y contacto
 
 Explora todos estos proyectos con filtros por área, detalles técnicos y mi trayectoria completa en el portafolio web:
 
-**→ [https://juliouou.github.io](https://juliouou.github.io)**
+* **Portafolio Web:** [https://juliouou.github.io](https://juliouou.github.io)
+* **Correo:** [jcmaldonado21@utpl.edu.ec](mailto:jcmaldonado21@utpl.edu.ec)
+* **Teléfono:** [+593 99 002 4617](tel:+593990024617)

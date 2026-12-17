@@ -10,7 +10,7 @@
 
 ## Sobre mí
 
-Estudiante de 8.º ciclo de **Ingeniería en Ciencias de la Computación** en la Universidad Técnica Particular de Loja (**UTPL**), especializado en el **Itinerario de Datos**. Construyo aplicaciones web completas y sistemas inteligentes de principio a fin: desde el modelo de datos, pipelines ETL y arquitecturas RAG hasta las APIs, la interfaz y el despliegue continuo.
+Estudiante de 7.º ciclo de **Ingeniería en Ciencias de la Computación** en la Universidad Técnica Particular de Loja (**UTPL**), especializado en el **Itinerario de Datos**. Construyo aplicaciones web completas y sistemas inteligentes de principio a fin: desde el modelo de datos, pipelines ETL y arquitecturas RAG hasta las APIs, la interfaz y el despliegue continuo.
 
 He trabajado en proyectos de salud, educación, turismo, comercio y GovTech aplicando Git, pull requests, pruebas automatizadas y desarrollo guiado por especificaciones (SDD). Nací en Madrid y vivo en Loja, Ecuador. Busco aportar en equipos de **Desarrollo Backend/Full-Stack, Datos o Inteligencia Artificial**.
 
